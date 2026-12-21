@@ -1,0 +1,2 @@
+This repo demonstrates Spring Security for role based authorization and authentication starting from using the default login form provided by Spring Security with default username and password and then setting our own user username and password.
+CSRF is then disabled and Session is managed before the default AuthenticationProvider using UserDetailsService is customized to fetch user details from a mysql database and the password is then encrypted using BCryptPaswordEncoder.
